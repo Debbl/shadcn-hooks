@@ -45,7 +45,7 @@
     "fumadocs-docgen": "^3.1.0",
     "fumadocs-mdx": "^15.4.0",
     "fumadocs-ui": "^16.15.10",
-    "glob": "^13.0.6",
+    "glob": "^14.0.0",
     "input-otp": "^1.5.0",
     "lucide-react": "^1.45.0",
     "mdast-util-mdxjs-esm": "^2.0.1",
