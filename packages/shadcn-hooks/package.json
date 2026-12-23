@@ -57,5 +57,5 @@
   "peerDependencies": {
     "react": ">=18"
   },
-  "packageManager": "pnpm@12.4.1"
+  "packageManager": "pnpm@12.10.0"
 }
